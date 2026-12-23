@@ -1,3 +1,22 @@
+<!-- berkedrms:start -->
+# The Agency
+
+**The agent library behind my Corevia catalogue: software, healthcare IT, product and reporting roles.**
+
+Corevia ajan kataloğunun ana kaynağı: yazılım, sağlık BT/HBYS, ürün ve raporlama.
+
+| | |
+|---|---|
+| **Maintained here by** | [Berke Durmuş](https://github.com/Berkedrms), Full Stack Developer |
+| **What I use it for** | Picking a specialist agent for a task instead of prompting from scratch. |
+| **Built on** | [agency-agents](https://github.com/msitarzewski/agency-agents) by its contributors, with my own adaptations |
+| **License** | MIT, see [LICENSE](LICENSE) |
+
+The original project's documentation follows.
+
+---
+<!-- berkedrms:end -->
+
 # 🎭 The Agency by Berke Durmuş
 
 > **AI-supported specialist agent library for software development, healthcare IT workflows, product design, reporting, and business process automation.**
